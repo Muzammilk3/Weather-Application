@@ -23,8 +23,8 @@ Start-Process "http://localhost:8000"
 Or with Node (if you have http-server installed):
 
 ```powershell
-npx http-server -p 8000
-Start-Process "http://localhost:8000"
+npx http-server -p 3000
+Start-Process "http://localhost:3000"
 ```
 
 ## Deploy (GitHub Pages)
