@@ -31,7 +31,7 @@ Start-Process "http://localhost:3000"
 To publish the static site from this repo:
 1. In the repository settings on GitHub, go to Pages.
 2. Set the source to the `main` branch and `/ (root)` folder.
-3. Save — the site will be available at `https://<username>.github.io/Weather-App/`.
+3. Save — the site will be available at `https://muzammilk3.github.io/Weather-App/`.
 
 ## Contributing
 If you'd like to expand the project (add CSS, JavaScript, API integration), feel free to open a PR or create a branch.
