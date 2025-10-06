@@ -14,10 +14,10 @@ The easiest way is to open `index.html` directly in your browser. For a local se
 PowerShell (from the project folder):
 
 ```powershell
-# serve the current folder on port 8000 (requires Python 3)
-python -m http.server 8000
-# then open http://localhost:8000 in your browser
-Start-Process "http://localhost:8000"
+# serve the current folder on port 3000 (requires Python 3)
+python -m http.server 3000
+# then open http://localhost:3000 in your browser
+Start-Process "http://localhost:3000"
 ```
 
 Or with Node (if you have http-server installed):
