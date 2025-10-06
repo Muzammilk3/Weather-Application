@@ -33,8 +33,3 @@ To publish the static site from this repo:
 2. Set the source to the `main` branch and `/ (root)` folder.
 3. Save — the site will be available at `https://muzammilk3.github.io/Weather-App/`.
 
-## License
-MIT — see the LICENSE file (not included). By contributing, you agree to license your contributions under the same terms.
-
-## Author
-Created and pushed from local workspace by the repository owner.
